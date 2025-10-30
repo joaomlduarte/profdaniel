@@ -1,0 +1,17 @@
+{
+  "platforms": [
+    "android"
+  ],
+  "apple": {
+    "modules": [
+      "ExpoMicroIdeModule"
+    ]
+  },
+  "android": {
+    "modules": [
+      "expo.modules.microide.ExpoMicroIdeModule"
+    ]
+  }
+}
+
+//aa
