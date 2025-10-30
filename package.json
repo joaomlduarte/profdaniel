@@ -28,12 +28,12 @@
   "author": "Francisco Juan <juansoussev@gmail.com> (Juan-Severiano)",
   "license": "MIT",
   "homepage": "https://github.com/Juan-Severiano/expo-micro-ide#readme",
-  "dependencies": {},
   "devDependencies": {
     "@types/react": "~19.1.0",
-    "expo-module-scripts": "^5.0.7",
     "expo": "^54.0.18",
-    "react-native": "0.81.5"
+    "expo-module-scripts": "^5.0.7",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3"
   },
   "peerDependencies": {
     "expo": "*",
