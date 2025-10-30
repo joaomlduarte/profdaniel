@@ -105,3 +105,4 @@ Veja o [aplicativo de exemplo](./example/) para uma implementação completa.
 ## Licença
 
 MIT
+aaa
